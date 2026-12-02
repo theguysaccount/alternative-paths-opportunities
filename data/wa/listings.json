@@ -1,22 +1,22 @@
 {
- "checked": "2026-12-01T08:38:40Z",
+ "checked": "2026-12-02T03:10:26Z",
  "datasets": {
   "programs": {
    "id": "4mxd-hz2q",
    "name": "L&I Apprenticeship Program Details",
-   "updated": "2026-11-07T01:01:46Z",
+   "updated": "2026-12-01T20:47:45Z",
    "page": "https://data.wa.gov/d/4mxd-hz2q"
   },
   "occupations": {
    "id": "6zih-i79k",
    "name": "L&I Apprenticeship Occupation details",
-   "updated": "2026-11-07T01:01:43Z",
+   "updated": "2026-12-01T20:47:38Z",
    "page": "https://data.wa.gov/d/6zih-i79k"
   },
   "counties": {
    "id": "euks-5kq7",
    "name": "L&I Apprenticeship Program County details",
-   "updated": "2026-11-07T01:01:40Z",
+   "updated": "2026-12-01T20:47:25Z",
    "page": "https://data.wa.gov/d/euks-5kq7"
   }
  },
@@ -7567,8 +7567,8 @@
    "field": "Industrial Machinery Mechanics",
    "term_hours": 8000,
    "rsi_hours": 600,
-   "start_wage": 17.13,
-   "journey_wage": 28.55,
+   "start_wage": 17.73,
+   "journey_wage": 29.55,
    "shop": "Non-Union",
    "program_url": "https://www.AJACtraining.org",
    "program_approved": "2022-10-20",
@@ -8505,8 +8505,8 @@
    "field": "Maintenance and Repair Workers General",
    "term_hours": 3000,
    "rsi_hours": 300,
-   "start_wage": 17.13,
-   "journey_wage": 20.15,
+   "start_wage": 17.73,
+   "journey_wage": 20.86,
    "shop": "Non-Union",
    "program_url": "https://www.AJACtraining.org",
    "program_approved": "2022-10-20",
