@@ -1,1 +1,59 @@
-[]
+[
+ {
+  "added": 1,
+  "app": "us-digital-corps",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-19",
+  "detected": "2026-12-19",
+  "doc": "home",
+  "excerpts": [
+   "General Services Administration"
+  ],
+  "id": "2026-12-19-us-digital-corps-home",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "U.S. Digital Corps",
+  "url": "https://digitalcorps.gsa.gov/",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "us-digital-corps",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-19",
+  "detected": "2026-12-19",
+  "doc": "faq",
+  "excerpts": [
+   "General Services Administration"
+  ],
+  "id": "2026-12-19-us-digital-corps-faq",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "U.S. Digital Corps FAQ",
+  "url": "https://digitalcorps.gsa.gov/faq/",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "us-digital-corps",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-19",
+  "detected": "2026-12-19",
+  "doc": "apply",
+  "excerpts": [
+   "General Services Administration"
+  ],
+  "id": "2026-12-19-us-digital-corps-apply",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Apply to the U.S. Digital Corps",
+  "url": "https://digitalcorps.gsa.gov/apply/",
+  "via": "direct"
+ }
+]
