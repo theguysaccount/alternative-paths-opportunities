@@ -120,7 +120,8 @@ class Ctx:
         used = {e["doc"]["id"] for f in facts for e in f["evidence"]}
         asof = min((docs[d]["last_ok"] or p["reviewed"]) for d in used) if used else p["reviewed"]
         unread = [docs[d] for d in sorted(used) if docs[d]["status"] and docs[d]["status"] != "ok"]
-        return dict(p, docs=docs, fact_list=facts, asof=asof, unread=unread,
+        # `published` is set once; `reviewed` moves with every re-review, so it only stands in when `published` is missing.
+        return dict(p, published=p.get("published") or p["reviewed"], docs=docs, fact_list=facts, asof=asof, unread=unread,
                     missing=sum(1 for f in facts for e in f["evidence"] if not e["found"]))
 
 
@@ -324,7 +325,7 @@ def page_program(ctx, p):
     problem = f"{ctx.repo_url}/issues/new?template=problem.yml&title={urlquote('Problem: ' + p['name'])}"
     desc = f"{p['name']} ({p['agency']}): {p['facts'].get('pay', p['facts'].get('what'))['summary']} Quoted from the official page, re-checked weekly."
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f"{p['name']}: pay, eligibility and how to apply",
-           "datePublished": p["reviewed"], "dateModified": p["asof"], "mainEntityOfPage": ctx.url(path),
+           "datePublished": p["published"], "dateModified": p["asof"], "mainEntityOfPage": ctx.url(path),
            "author": {"@type": "Organization", "name": BRAND, "url": ctx.url("")},
            "about": {"@type": "Organization", "name": p["agency"]}}]
     notes = []
@@ -394,7 +395,7 @@ def feed_xml(ctx):
             items.append((c["date"], f"wa-removed-{c['date']}-{len(c['removed'])}", f"{len(c['removed'])} Washington apprenticeship occupation(s) no longer active",
                           "washington/", f"<p>No longer active in the state's data updated {E(c['date'])}: {E(names)}.</p>"))
     for p in ctx.programs:
-        items.append((p["reviewed"], f"program-{p['slug']}", f"Listed: {p['name']}", f"programs/{p['slug']}/", f"<p>{E(p['agency'])}. {E(p['status_label'])}.</p>"))
+        items.append((p["published"], f"program-{p['slug']}", f"Listed: {p['name']}", f"programs/{p['slug']}/", f"<p>{E(p['agency'])}. {E(p['status_label'])}.</p>"))
     items.sort(key=lambda x: (x[0], x[1]), reverse=True)
     out = "".join(f"<item><title>{E(t)}</title><link>{E(ctx.url(link))}</link><guid isPermaLink=\"false\">{E(g)}</guid>"
                   f"<pubDate>{format_datetime(dt.datetime.fromisoformat(d[:10]).replace(hour=12, tzinfo=dt.timezone.utc))}</pubDate>"

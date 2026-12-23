@@ -1,3 +1,4 @@
+import datetime as dt
 import json
 import os
 import re
@@ -28,6 +29,13 @@ class ProgramTests(unittest.TestCase):
                 for f in p["facts"].values():
                     self.assertTrue(f["evidence"], "every fact cites a passage")
                     self.assertIsNone(LOADED.search(f["summary"]), f["summary"])
+
+    def test_published_is_a_date_no_later_than_reviewed(self):
+        for p in S.apps():
+            if "published" in p:
+                with self.subTest(p=p["slug"]):
+                    self.assertRegex(p["published"], r"^\d{4}-\d{2}-\d{2}$")
+                    self.assertLessEqual(dt.date.fromisoformat(p["published"]), dt.date.fromisoformat(p["reviewed"]))
 
 
 class WashingtonDataTests(unittest.TestCase):
