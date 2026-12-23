@@ -25,6 +25,20 @@ Schedule check at launch: on 22 Nov 2026 the weekly self-test and the listings r
 - **Pages that differ by country.** GitHub runs jobs in several countries, and some publishers show a page differently by country (on 22 Nov 2026 one check ran in Chile and was shown Chile's versions of Google's and OpenAI's privacy policies). Each check looks up the country its runner reaches the web from and does nothing outside the US; pages known to vary are pinned to their US version in the URL (for example `gl=US`). After pinning a URL, or if a regional read slips through, run `python3 -m pipeline.check --rebaseline` from a US machine: it saves new fingerprints without recording changes. Remove any false entries from `data/changes.json` and note them in `data/corrections.json`.
 - **The refresh run summary** says how many listings were added or dropped when the state publishes its monthly update.
 
+## Reviewing from outside the United States
+
+The pages here describe the US version of each source. Before you read a source, check where your machine reaches the web from:
+
+```
+curl -s https://www.cloudflare.com/cdn-cgi/trace | sed -n 's/^loc=//p'
+```
+
+If the answer is not `US`:
+
+- Never run `pipeline.check` without `--offline`. It would save another country's version of each page as the record.
+- Treat every page you read as possibly a different version from the one this site describes.
+- After you push, start the check on GitHub with `gh workflow run check.yml`. It reads from the US or does nothing, and its log says which. If it ran outside the US, start it again. When a US run has finished, confirm that it found every quote, and take back any quote it did not find.
+
 ## Keys Jack can turn later
 
 ### 1. Custom domain (the domain rollout session's job)
