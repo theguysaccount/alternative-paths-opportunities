@@ -55,5 +55,24 @@
   "title": "Apply to the U.S. Digital Corps",
   "url": "https://digitalcorps.gsa.gov/apply/",
   "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "us-digital-corps",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-23",
+  "detected": "2026-12-23",
+  "doc": "apply",
+  "excerpts": [
+   "Digital Corps events on the calendar at this time."
+  ],
+  "id": "2026-12-23-us-digital-corps-apply",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 5,
+  "title": "Apply to the U.S. Digital Corps",
+  "url": "https://digitalcorps.gsa.gov/apply/",
+  "via": "direct"
  }
 ]

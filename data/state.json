@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-19T14:57:27Z",
+ "checked": "2026-12-23T16:37:58Z",
  "docs": {
   "americorps/asn": {
    "archive_url": "https://web.archive.org/web/20260630122352/https://americorps.gov/serve/americorps/americorps-state-national",
    "capture": "20260630122352",
-   "checked": "2026-12-19T14:57:02Z",
+   "checked": "2026-12-23T16:37:36Z",
    "error": "",
    "last_ok": "2026-06-30T12:23:52Z",
    "note": "the host does not show robots.txt to automated readers; showing the last good read",
@@ -16,9 +16,9 @@
   "job-corps/faq": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-19T14:57:14Z",
+   "checked": "2026-12-23T16:37:45Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:14Z",
+   "last_ok": "2026-12-23T16:37:45Z",
    "note": "",
    "status": "ok",
    "url": "https://www.jobcorps.gov/faqs",
@@ -28,9 +28,9 @@
   "job-corps/home": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-19T14:57:12Z",
+   "checked": "2026-12-23T16:37:43Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:12Z",
+   "last_ok": "2026-12-23T16:37:43Z",
    "note": "",
    "status": "ok",
    "url": "https://www.jobcorps.gov/",
@@ -40,21 +40,21 @@
   "rapid-response/layoffs": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-19T14:57:16Z",
+   "checked": "2026-12-23T16:37:47Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:16Z",
+   "last_ok": "2026-12-23T16:37:47Z",
    "note": "",
    "status": "ok",
    "url": "https://www.dol.gov/agencies/eta/layoffs",
    "via": "direct",
-   "words": 558
+   "words": 554
   },
   "registered-apprenticeship/seekers": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-19T14:57:18Z",
+   "checked": "2026-12-23T16:37:49Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:18Z",
+   "last_ok": "2026-12-23T16:37:49Z",
    "note": "",
    "status": "ok",
    "url": "https://www.apprenticeship.gov/career-seekers",
@@ -64,23 +64,23 @@
   "us-digital-corps/apply": {
    "archive_url": "",
    "capture": "",
-   "changed": "2026-12-19",
-   "checked": "2026-12-19T14:57:25Z",
+   "changed": "2026-12-23",
+   "checked": "2026-12-23T16:37:56Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:25Z",
+   "last_ok": "2026-12-23T16:37:56Z",
    "note": "",
    "status": "ok",
    "url": "https://digitalcorps.gsa.gov/apply/",
    "via": "direct",
-   "words": 165
+   "words": 132
   },
   "us-digital-corps/faq": {
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-19",
-   "checked": "2026-12-19T14:57:23Z",
+   "checked": "2026-12-23T16:37:53Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:23Z",
+   "last_ok": "2026-12-23T16:37:53Z",
    "note": "",
    "status": "ok",
    "url": "https://digitalcorps.gsa.gov/faq/",
@@ -91,9 +91,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-19",
-   "checked": "2026-12-19T14:57:20Z",
+   "checked": "2026-12-23T16:37:51Z",
    "error": "",
-   "last_ok": "2026-12-19T14:57:20Z",
+   "last_ok": "2026-12-23T16:37:51Z",
    "note": "",
    "status": "ok",
    "url": "https://digitalcorps.gsa.gov/",
@@ -101,7 +101,7 @@
    "words": 459
   }
  },
- "last_run_ok": "2026-12-19T14:57:27Z",
+ "last_run_ok": "2026-12-23T16:37:58Z",
  "quotes": {
   "0da3083c3777f1": {
    "app": "americorps",
@@ -113,79 +113,79 @@
    "app": "registered-apprenticeship",
    "doc": "seekers",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "35e254251f4a64": {
    "app": "us-digital-corps",
    "doc": "home",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "439ea90a2c0adc": {
    "app": "job-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "44c4416489a456": {
    "app": "us-digital-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "4f76be870dd591": {
    "app": "us-digital-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "51a7af4613fc3d": {
    "app": "job-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "5a5e657d6a31da": {
    "app": "job-corps",
    "doc": "home",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "63ad3b20197f2c": {
    "app": "registered-apprenticeship",
    "doc": "seekers",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "6c804ff48f1a78": {
    "app": "registered-apprenticeship",
    "doc": "seekers",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "7e46ced6a3eeaf": {
    "app": "job-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "98e54d926c2f0e": {
    "app": "rapid-response",
    "doc": "layoffs",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "a21353c750bfe6": {
    "app": "us-digital-corps",
    "doc": "apply",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "a8bb14100dea19": {
    "app": "registered-apprenticeship",
    "doc": "seekers",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "ab625eb7ee93ad": {
    "app": "americorps",
@@ -197,19 +197,19 @@
    "app": "job-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "e144830d9dd14d": {
    "app": "rapid-response",
    "doc": "layoffs",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "e19c0980221450": {
    "app": "us-digital-corps",
    "doc": "faq",
    "found": true,
-   "last_found": "2026-12-19"
+   "last_found": "2026-12-23"
   },
   "e6b63cbbc952a4": {
    "app": "americorps",
