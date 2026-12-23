@@ -1,6 +1,7 @@
 # Weekly: run the tests, check the live site in headless Chrome, check every sitemap page, the feed,
 # the open data and how fresh the data is. If the Washington listings are over 3 days old, start a refresh.
 # A failure opens (or comments on) one issue labeled ops-alert; GitHub also emails the repo owner.
+# The next clean run closes that issue.
 # Read-only for the site. The keep-alive job runs even when the self-test fails.
 name: Weekly self-test
 
@@ -62,6 +63,16 @@ jobs:
           else
             gh issue create --label ops-alert --title "Weekly self-test failed" --body "The weekly self-test failed: $run. OPERATIONS.md explains each check."
           fi
+      - name: Close the failure issue after a clean run
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          gh issue list --label ops-alert --state open --limit 100 --json number,title \
+            --jq '.[] | select(.title == "Weekly self-test failed") | .number' |
+          while read -r n; do gh issue close "$n" --comment "Self-test passed, closing: $run"; done
 
   keepalive:
     needs: selftest
